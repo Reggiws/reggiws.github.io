@@ -9,7 +9,7 @@ body.theme-luka .education-entry:last-child { border:0; margin-bottom:0; padding
 body.theme-luka .education-entry p { margin:0 0 4px; }
 body.theme-luka .school-mark { flex:none; width:50px; height:50px; display:grid; place-items:center; border:1px solid var(--luka-border); border-radius:5px; color:var(--luka-accent); background:var(--luka-social-bg); font:600 14px/1 Georgia,serif; letter-spacing:.03em; }
 body.theme-luka .school-seal { flex:none; width:50px; height:50px; object-fit:contain; border:1px solid var(--luka-border); border-radius:6px; background:#fff; padding:4px; }
-body.theme-luka .lab-mark { font-size:23px; }
+body.theme-luka .lab-seal { flex:none; width:76px; height:66px; object-fit:contain; border:1px solid var(--luka-border); border-radius:6px; background:#fff; padding:4px; }
 body.theme-luka .exp-subdetail { color:var(--luka-secondary); font-size:13px; }
 body.theme-luka .research-entry { padding-top:2px; }
 body.theme-luka .research-entry .exp-title a { color:var(--luka-text); }
